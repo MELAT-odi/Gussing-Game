@@ -6,7 +6,7 @@ A simple command-line game built with Python where the player tries to guess a r
 
 ## 📌 Features
 
-- Random number generation (1 to 30)
+- Random number generation (1 to 20)
 - User input validation
 - 5 attempts limit
 - Hints system:
@@ -20,7 +20,7 @@ A simple command-line game built with Python where the player tries to guess a r
 ## 🎯 How to Play
 
 1. Run the program
-2. Guess a number between 1 and 30
+2. Guess a number between 1 and 20
 3. You will get hints after each guess:
    - Too High 📈
    - Too Low 📉
@@ -37,6 +37,7 @@ A simple command-line game built with Python where the player tries to guess a r
 - Python functions
 - Loops (`while`)
 - Conditional statements (`if / elif / else`)
+- While loop and the use of else with loops (while-else behavior)
 - Exception handling (`try / except`)
 - Random module
 - Game logic design
